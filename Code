@@ -1,0 +1,47 @@
+def calcular_cantidad_pedir(stock_actual, stock_minimo): 
+
+    if stock_actual < stock_minimo: 
+
+        return stock_minimo - stock_actual 
+
+    else: 
+
+        return 0 
+
+ 
+
+inventario = [ 
+
+    ["A-001", "Cuaderno cosido", 8, 20], 
+
+    ["A-002", "Lapiz HB", 25, 15], 
+
+    ["A-003", "Borrador", 3, 10], 
+
+    ["A-004", "Regla 30 cm", 12, 12], 
+
+    ["A-005", "Lapicero negro", 2, 25], 
+
+    ["A-006", "Carpeta plastica", 18, 10], 
+
+] 
+
+ 
+
+print("Listado de reabastecimiento") 
+
+print("Nombre | Stock actual | Stock minimo | Cantidad a pedir") 
+
+print("------------------------------------------------------") 
+
+for articulo in inventario: 
+
+    nombre = articulo[1] 
+
+    stock_actual = articulo[2] 
+
+    stock_minimo = articulo[3] 
+
+    cantidad = calcular_cantidad_pedir(stock_actual, stock_minimo) 
+
+    print(f"{nombre} | {stock_actual} | {stock_minimo} | {cantidad}")
